@@ -21,7 +21,7 @@ La carpeta nace con un ejemplo que ya funciona: la mortalidad por edad en Virgin
 Por omisión, el informe se escribe en Typst y el análisis en Julia. Se cambian con dos opciones:
 
 | Opción | Qué da |
-| :--- | :--- |
+| :------ | :---------- |
 | `--typst` o `--quarto` | El informe en Typst (`informe.typ`) o en Quarto (`informe.qmd`) |
 | `--julia`, `--r` o `--python` | El análisis en Julia o en R, con una figura, o en Python, con una tabla |
 
@@ -29,8 +29,8 @@ Por ejemplo, `nuevo-proyecto paro --quarto --r`. Python queda para limpiar y pre
 
 ## Qué va en cada sitio
 
-| | |
-| :--- | :--- |
+| Carpeta o archivo | Qué va ahí |
+| :----- | :--------- |
 | `datos/` | Los datos, tal como llegaron, y `LEEME.md`, con la procedencia de cada archivo |
 | `codigo/` | `funciones` (las piezas del análisis) y `analisis` (el guion que las usa) |
 | `pruebas/` | Las pruebas de las funciones |

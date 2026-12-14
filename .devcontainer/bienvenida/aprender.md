@@ -30,7 +30,7 @@ yt-dlp deja cada lista en su carpeta de `Cursos`, con las clases numeradas, los 
 ## Mientras: ver con el lápiz en la mano
 
 | Tecla | Qué hace |
-| :--- | :--- |
+| :----- | :--------- |
 | `Espacio` | Pausa |
 | `←` `→` · `↑` `↓` | 5 segundos atrás o adelante · un minuto |
 | `[` `]` · `Retroceso` | Más despacio o más deprisa · velocidad normal |
@@ -69,7 +69,7 @@ yt-dlp deja cada lista en su carpeta de `Cursos`, con las clases numeradas, los 
 ## Un día de curso
 
 | Tiempo | Qué |
-| :--- | :--- |
+| :----- | :---------- |
 | 10 minutos | Los repasos que tocan hoy: preguntas sin mirar |
 | Una clase | Verla con pausas, escribiendo cada idea |
 | 5 minutos | Las tres ideas, sin mirar; completar las notas |

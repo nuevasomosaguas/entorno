@@ -13,7 +13,7 @@ abstract: |
 **Las carpetas.** Todo lo tuyo vive en tu carpeta personal, y el gestor de archivos (Thunar) tiene un marcador para cada una:
 
 | Carpeta | Qué va ahí |
-| :--- | :--- |
+| :--- | :----------- |
 | `Documents` | Tus trabajos. Aquí están este manual, el de la terminal y la biblioteca de la Nueva Somosaguas |
 | `Biblioteca` | Tus libros y artículos, con su ficha: los guarda Zotero |
 | `Notas` | Tu cuaderno de Obsidian |
@@ -39,7 +39,7 @@ En unos segundos compila un documento en Typst, hace una cuenta en Julia y una c
 La terminal es la forma más rápida y reproducible de trabajar con datos. Se abre de tres maneras:
 
 | Cómo | Qué abre |
-| :--- | :--- |
+| :------ | :---------- |
 | `F12` | Un terminal que baja desde arriba; `F12` otra vez lo esconde |
 | `Super+Intro` en Thunar | Un terminal en la carpeta que estás viendo (`Super` es la tecla de Windows) |
 | *Sesión de trabajo*, en el menú | Zellij, con una pestaña por herramienta: terminal, git, Julia, R, SQL, lecturas y sistema |
@@ -59,7 +59,7 @@ git config --global user.email "tu@correo.es"
 ## Calcular
 
 | Lenguaje | Cómo se abre |
-| :--- | :--- |
+| :-- | :----------- |
 | Julia | `julia` en el terminal, o `pluto` para los cuadernos reactivos (en el navegador, `localhost:1234`) |
 | R | RStudio, en el menú, o `R` en el terminal |
 | Python | `python`, con pandas, polars y DuckDB ya instalados |
@@ -99,7 +99,7 @@ pandoc informe.md -o informe.pdf
 - **A mano:** Xournal++, para escribir y anotar PDF.
 
 | Tecla | Captura |
-| :--- | :--- |
+| :----- | :--------- |
 | `Impr Pant` | Una zona, al portapapeles |
 | `Ctrl+Impr` | El texto de una zona, reconocido (OCR), al portapapeles |
 | `Super+Mayús+Impr` | La última captura, abierta en Xournal++ para anotarla |

@@ -211,7 +211,7 @@ RUN Rscript -e 'tinytex::install_tinytex(version = "'"${TINYTEX_VERSION}"'", bun
 # la caché de todos los RUN que lo siguen, y lo que se rehace se vuelve a exportar.
 
 # Tema de Quarto de Somosaguas (HTML y Typst), fijado por commit.
-ARG SOMOSAGUAS_QUARTO_REV=28b2c4423f5505113d086bd06a957fcc1c58bf8e
+ARG SOMOSAGUAS_QUARTO_REV=5ed9477d081bfed668c2a87a559083ca4685d7dc
 # El tema de Quarto de la Nueva Somosaguas, dentro de Quarto: la extensión entre las
 # que trae de serie (somosaguas-html y somosaguas-typst funcionan en cualquier carpeta,
 # sin quarto install extension) y, además, como aspecto por omisión. Quarto no tiene
@@ -239,7 +239,7 @@ RUN q=$(dirname "$(dirname "$(readlink -f "$(command -v quarto)")")") \
     && cp "$e/typst-template.typ" "$e/../../pandoc/default.typst" /etc/skel/.local/share/pandoc/templates/ \
     && rm -rf /tmp/somosaguas-quarto-theme-*
 # La plantilla de Typst de Somosaguas, como paquete local (@local/somosaguas), fijada por commit.
-ARG SOMOSAGUAS_TYPST_REV=d8760d5333d7d0418a71db69f8b2da6c28de5644
+ARG SOMOSAGUAS_TYPST_REV=75d9b2d6efa8e74d5a72f3935155a886ed7a2e36
 # La misma plantilla en Typst puro, como paquete local de cada cuenta: se importa desde
 # cualquier carpeta (#import "@local/somosaguas:0.1.0") y «typst init
 # @local/somosaguas:0.1.0 trabajo» crea un documento nuevo con ella.
